@@ -89,14 +89,7 @@ Human-Activity-Pattern-Clustering/
 
 ## Expected Outcomes
 
-- Discover meaningful groups of human activity patterns.
-- Identify similarities between sensor measurements.
-- Compare different clustering approaches.
-- Visualize and interpret the discovered clusters.
 
----
-
-**Course:** Machine Learning  
 **Academic Year:** 2026/2027  
 **Faculty:** Faculty of Computers and Information Technology  
 **University:** Helwan National University
