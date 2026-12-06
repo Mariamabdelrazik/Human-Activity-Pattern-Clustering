@@ -81,7 +81,7 @@ Human-Activity-Pattern-Clustering/
 
 | Member | Responsibility |
 |---|---|
-| Member 1 | Dataset Understanding |
+| Member 1 | Dataset collecting and Understanding |
 | Member 2 | Data Cleaning and Preprocessing |
 | Member 3 | EDA and Feature Engineering |
 | Member 4 | K-Means Clustering |
