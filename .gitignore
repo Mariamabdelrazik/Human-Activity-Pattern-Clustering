@@ -2,7 +2,7 @@
 __pycache__/
 *.py[cod]
 
-# Jupyter Notebook
+# Jupyter
 .ipynb_checkpoints/
 
 # Virtual environments
@@ -10,16 +10,16 @@ __pycache__/
 venv/
 env/
 
-# Environment variables and secrets
+# Secrets
 .env
 
-# System files
+# Operating system files
 .DS_Store
 Thumbs.db
 
-# Log files
+# Logs
 *.log
 
-# Large generated datasets
+# Local datasets
 data/raw/
 data/processed/
