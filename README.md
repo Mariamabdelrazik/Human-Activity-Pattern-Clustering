@@ -1,98 +1,88 @@
 # Human Activity Pattern Clustering
 
-**Machine Learning – Unsupervised Learning Project**
-
----
-
 ## Project Overview
 
-Human Activity Pattern Clustering is an Unsupervised Machine Learning project that aims to discover and group human activities based on wearable sensor data.
+This project focuses on discovering human activity patterns using unsupervised machine learning techniques.
 
-The project uses measurements collected from sensors such as Accelerometers and Gyroscopes to identify patterns in human movements and discover naturally occurring activity groups.
+It uses smartphone sensor measurements collected through accelerometer and gyroscope sensors to identify groups of similar movement patterns.
 
-The main goal is to explore how clustering algorithms can recognize similarities between different human activities without using predefined activity labels during training.
-
-## Project Objectives
-
-- Understand and analyze wearable sensor data.
-- Perform data cleaning and preprocessing.
-- Explore patterns and relationships between sensor measurements.
-- Apply feature engineering and feature scaling.
-- Implement clustering algorithms to discover activity patterns.
-- Evaluate and compare clustering results.
-- Visualize and interpret the resulting clusters.
+The project uses the UCI Human Activity Recognition Using Smartphones dataset.
 
 ## Dataset
 
-The project will use a Human Activity Recognition dataset containing sensor measurements related to human movement.
+The dataset contains:
+- 10,299 samples.
+- 561 original sensor features.
+- 30 participants.
+- 6 physical activities.
 
-**Main Data Sources:**
-- Accelerometer measurements.
-- Gyroscope measurements.
-- Other available wearable sensor features.
+### Activities
+- Walking
+- Walking Upstairs
+- Walking Downstairs
+- Sitting
+- Standing
+- Laying
 
-Dataset source and details will be added after final dataset selection.
+Dataset Source:
+[UCI Human Activity Recognition Using Smartphones](https://archive.ics.uci.edu/dataset/240/human+activity+recognition+using+smartphones)
 
 ## Project Workflow
 
-1. Dataset Understanding and Exploration.
-2. Data Cleaning and Preprocessing.
-3. Exploratory Data Analysis (EDA).
-4. Feature Engineering and Scaling.
-5. Clustering Model Implementation.
-6. Model Evaluation and Comparison.
-7. Results Visualization and Interpretation.
+1. Dataset Collection and Understanding
+2. Data Cleaning and Preparation
+3. Exploratory Data Analysis (EDA)
+4. Feature Engineering and Feature Selection
+5. Feature Scaling and Dimensionality Reduction using PCA
+6. Clustering Model Implementation
+7. Model Evaluation and Comparison
+8. Final Model Selection
 
-## Machine Learning Algorithms
+## Clustering Algorithms
 
-The project will explore the following clustering algorithms:
+The project explores the following algorithms:
 
-- K-Means Clustering
-- Hierarchical Clustering
+- K-Means
+- K-Means++ Initialization
+- Bisecting K-Means
+- DBSCAN
 
-## Tools and Technologies
+MiniBatchKMeans is also considered as an additional scalable model variant.
+
+## Evaluation Metrics
+
+The clustering models are evaluated using suitable unsupervised learning metrics:
+
+- Silhouette Score
+- Davies-Bouldin Index
+- Calinski-Harabasz Score
+
+Activity labels are kept separate from clustering inputs and are used only for post-clustering interpretation.
+
+## Technologies Used
 
 - Python
-- Google Colab / Jupyter Notebook
+- Google Colab
+- Jupyter Notebook
 - Pandas
 - NumPy
 - Matplotlib
 - Seaborn
 - Scikit-learn
+- SciPy
+- Joblib
+- Streamlit
 
 ## Repository Structure
 
 ```text
 Human-Activity-Pattern-Clustering/
 │
-├── Dataset/
-│
-├── Notebooks/
-│
-├── Visualizations/
-│
-├── Results/
-│
+├── notebooks/
+├── data/
+├── models/
+├── results/
+├── app/
 ├── README.md
-└── requirements.txt
-```
-
-## Team Members
-
-| Member | Responsibility |
-|---|---|
-| Member 1 | Dataset collecting and Understanding |
-| Member 2 | Data Cleaning and Preprocessing |
-| Member 3 | EDA and Feature Engineering |
-| Member 4 | K-Means Clustering |
-| Member 5 | Hierarchical Clustering and Evaluation |
-
-## Expected Outcomes
-
-- Discover meaningful groups of human activity patterns.
-- Identify similarities between sensor measurements.
-- Compare different clustering approaches.
-- Visualize and interpret the discovered clusters.
-
----
-
+├── requirements.txt
+└── .gitignore
