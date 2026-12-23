@@ -4,4 +4,4 @@ This folder contains the Streamlit GUI for the Human Activity Pattern Clustering
 
 The application will allow users to upload sensor data, apply the saved preprocessing pipeline, and view the assigned activity-pattern clusters.
 
-The final trained model and preprocessing objects will be integrated after model evaluation and selection.
+The final trained model : (https://d5c784ce157103328d.gradio.live/)
